@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>RUM launcher</title>
-<meta name="claude:search" content="Website for RUM, an unofficial PC compatibility layer and launcher for owners of an open-world console game. It shows the launcher, its presets for 6 and 8 GB graphics cards, what a PC needs, answers to common questions and credits. Bottle green, cream and gold, with a large name that fills with rum. A software landing page.">
+<meta name="claude:search" content="Website for RUM, an unofficial PC compatibility layer and launcher for owners of an open-world console game. It shows the launcher, its presets for 6 and 8 GB graphics cards, what a PC needs, answers to common questions and credits. Smoky dark, cream and gold, with a large name that fills with rum. A software landing page.">
 <meta name="description" content="RUM is an unofficial PC compatibility layer, made for graphics cards of 8 GB.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="mark.png">
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--deep:#06181b;--green:#0c3338;--card:#143d42;--cream:#faf2e2;--soft:#b9cfc9;--gold:#f0a030;--rum:#b85416}
+:root{color-scheme:dark;--deep:#141312;--green:#211f1d;--card:#2b2826;--cream:#faf2e2;--soft:#d6cbb9;--gold:#f0a030;--rum:#b85416}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px;scroll-behavior:smooth}
 body{margin:0;background:var(--deep);color:var(--cream);font:17px/1.6 "Instrument Sans","Segoe UI",sans-serif;overflow-x:clip}
@@ -18,14 +18,14 @@ nav{position:absolute;inset:0 0 auto;z-index:2;padding:14px max(5vw,16px)}
 nav .in{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap}nav img{width:46px;height:46px;margin-right:auto}
 nav a{color:var(--cream);text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}
 a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6px}
-header{position:relative;isolation:isolate;padding:92px max(5vw,16px) 0;text-align:center;background:radial-gradient(90% 60% at 15% 0,#125a60,transparent),linear-gradient(#0a2c31,#123c3f 55%,#5e3413 90%,#7a3f12)}
+header{position:relative;isolation:isolate;padding:92px max(5vw,16px) 0;text-align:center;background:radial-gradient(90% 60% at 15% 0,#3d3a37,transparent),linear-gradient(#171615,#26211d 55%,#5e3413 90%,#7a3f12)}
 #name{position:relative;width:min(820px,88vw);aspect-ratio:801/240;margin:10px auto 26px;background:var(--cream);-webkit-mask:url(word.png) center/100% 100%;mask:url(word.png) center/100% 100%}
 #name canvas{width:100%;height:100%;display:block}
-header p{margin:16px auto 0;font-size:19px;color:#e6e6d8}
+header p{margin:16px auto 0;font-size:19px;color:#ece3d3}
 .go{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;margin:26px 0 12px;border-radius:14px;background:var(--gold);color:#2a1503;font-weight:600;text-decoration:none}
-header small{display:block;font-size:15px;color:#e6e6d8}
+header small{display:block;font-size:15px;color:#ece3d3}
 .shot{display:block;position:relative;z-index:1;margin-bottom:-2px!important;width:min(1000px,100%);height:auto;margin:44px auto 0;border-radius:14px 14px 0 0;box-shadow:0 -10px 70px #0008}
-.wave{display:block;width:100%;height:46px;position:relative}
+.wave{display:block;width:calc(100% + 2*max(5vw,16px));margin:0 calc(-1*max(5vw,16px));height:46px;position:relative}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
 .two>div>p{margin-top:16px;color:var(--soft)}
 .feat{display:grid;gap:28px}.feat p{color:var(--soft);margin-top:6px}
@@ -35,7 +35,7 @@ header small{display:block;font-size:15px;color:#e6e6d8}
 .need{background:var(--green)}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:14px 12px 14px 0;border-top:1px solid #ffffff26;vertical-align:top}th{width:34%;font-weight:600}
 details{border-top:1px solid #ffffff26}summary{cursor:pointer;padding:16px 0;font:600 21px "Zilla Slab",Georgia,serif}details p{padding-bottom:20px;color:var(--soft)}
 .by{background:#5e3413}.by p{margin-top:16px}
-footer{padding:36px max(5vw,16px);background:#041012;color:var(--soft);font-size:15px}
+footer{padding:36px max(5vw,16px);background:#0d0c0b;color:var(--soft);font-size:15px}
 @media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}nav img{width:40px;height:40px}nav .in{gap:0 16px;font-size:15px}.shot{margin-top:32px;border-radius:8px 8px 0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -47,7 +47,7 @@ footer{padding:36px max(5vw,16px);background:#041012;color:var(--soft);font-size
 <a class="go" href="#download">Download</a>
 <small>RUM v0.1.2. Free and open source, GPL-3.0. No game files included.</small>
 <img class="shot" src="launcher.png" width="1000" height="683" alt="The RUM launcher on its Graphics page: dark green glass, gold tabs, a memory estimate and a Play button">
-<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#06181b" d="M0 26C150 4 260 44 420 26S700 6 860 26s220 14 340-4v24H0z"/></svg>
+<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path fill="#141312" d="M0 26C150 4 260 44 420 26S700 6 860 26s220 14 340-4v24H0z"/></svg>
 </header>
 <section class="band" id="features"><div class="in two"><div><h2>Built around a card that is always full</h2><p>The game was made for a console with far more graphics memory than most PCs have. Most of the work in RUM goes into living with that.</p></div>
 <div class="feat">
